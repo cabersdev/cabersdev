@@ -30,18 +30,10 @@
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=cabersdev&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics" />
+<img src="https://github-readme-stats.vercel.app/api?username=cabersdev&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=cabersdev&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=cabersdev&layout=compact&theme=tokyonight&hide_border=true"/>
 
-<img src="https://streak-stats.demolab.com?user=cabersdev&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
-
-</div>
-
----
-
-<div align="center">
-
-⭐️ From [cabersdev](https://github.com/cabersdev)
+<img src="https://streak-stats.demolab.com?user=cabersdev&theme=tokyonight&hide_border=true" />
 
 </div>
