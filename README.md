@@ -5,7 +5,6 @@
 ### BSc Statistics @unipd | Computational Statistics, Mathematical Statistics, Mathematical Modelling and Simulation Engineering | Targeting HPC
 
 [![GitHub](https://img.shields.io/badge/GitHub-cabersdev-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/cabersdev)
-[![Profile Views](https://komarev.com/ghpvc/?username=cabersdev&style=for-the-badge&color=6A5ACD)](https://github.com/cabersdev)
 
 </div>
 
