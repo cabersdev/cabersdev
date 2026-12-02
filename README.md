@@ -24,16 +24,3 @@
 
 </div>
 
----
-
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=cabersdev&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=cabersdev&layout=compact&theme=tokyonight&hide_border=true"/>
-
-<img src="https://streak-stats.demolab.com?user=cabersdev&theme=tokyonight&hide_border=true" />
-
-</div>
