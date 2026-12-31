@@ -2,7 +2,7 @@
 
 # Hi, I'm cabersdev 👋
 
-### BSc Statistics @unipd | Computational Statistics, Mathematical Statistics, Mathematical Modelling and Simulation Engineering | Targeting HPC
+### BSc Statistics @unipd | Computational Statistics, Mathematical Statistics, Mathematical Modelling and Simulation Engineering
 
 [![GitHub](https://img.shields.io/badge/GitHub-cabersdev-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/cabersdev)
 
